@@ -1,2 +1,3 @@
-# motionsites-pomeline-demo
-Standalone Pomeline motion design demo
+# Pomeline
+
+架空ブランドのコンセプトサイトです。購入・注文はできません。
